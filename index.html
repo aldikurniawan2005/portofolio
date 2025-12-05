@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio.code | Aldi Kurniawan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="main-window">
+    <aside class="sidebar">
+        <div class="activity-bar">
+            <i class="far fa-copy active"></i>
+            <i class="fas fa-search"></i>
+            <i class="fas fa-code-branch"></i>
+            <i class="fas fa-cog bottom-icon"></i>
+        </div>
+
+        <div class="explorer">
+            <div class="explorer-title">EXPLORER</div>
+            <div class="project-folder">
+                <div class="folder-header"><i class="fas fa-chevron-down"></i> PORTFOLIO-ALDI</div>
+                <ul class="file-list">
+                    <li class="file active" onclick="openTab('home')"><i class="fab fa-react react-icon"></i> home.jsx</li>
+                    <li class="file" onclick="openTab('about')"><i class="fas fa-brackets-curly json-icon"></i> about.json</li>
+                    <li class="file" onclick="openTab('projects')"><i class="fab fa-js js-icon"></i> projects.js</li>
+                    <li class="file" onclick="openTab('contact')"><i class="fab fa-css3-alt css-icon"></i> contact.css</li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+    <main class="editor-area">
+        <div class="tabs-header">
+            <div class="tab active" id="tab-home">
+                <i class="fab fa-react react-icon"></i> home.jsx <i class="fas fa-times close-tab"></i>
+            </div>
+        </div>
+
+        <div class="breadcrumbs">
+            src > components > <span id="current-file">home.jsx</span>
+        </div>
+
+        <div class="code-container">
+            <div class="line-numbers">
+                1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10
+            </div>
+
+            <!-- HOME -->
+            <div id="home" class="content-section active">
+                <div class="code-typing">
+<span class="keyword">import</span> React <span class="keyword">from</span> <span class="string">'react'</span>;<br><br>
+<span class="keyword">const</span> <span class="function">Introduction</span> = () => {<br>
+&nbsp;&nbsp;<span class="keyword">return</span> (<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;div&gt;</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;h1&gt;</span>Hi, Saya <span class="text-white">Aldi Kurniawan</span><span class="tag">&lt;/h1&gt;</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;h2&gt;</span><span class="typewriter">AI & IoT System Developer</span><span class="cursor">|</span><span class="tag">&lt;/h2&gt;</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;button&gt;</span><a href="#" onclick="openTab('projects')" class="btn-link">View Projects</a><span class="tag">&lt;/button&gt;</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;/div&gt;</span><br>
+&nbsp;&nbsp;);<br>
+}
+                </div>
+            </div>
+
+            <!-- ABOUT -->
+            <div id="about" class="content-section">
+                <div class="code-typing">
+{<br>
+&nbsp;&nbsp;<span class="key">"name"</span>: <span class="string">"Aldi Kurniawan Tampubolon"</span>,<br>
+&nbsp;&nbsp;<span class="key">"location"</span>: <span class="string">"Indonesia"</span>,<br>
+&nbsp;&nbsp;<span class="key">"status"</span>: <span class="string">"Open for 6 Month Internship"</span>,<br>
+&nbsp;&nbsp;<span class="key">"skills"</span>: [<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="string">"AI / DeepFace"</span>, <span class="string">"Python"</span>, <span class="string">"Flask"</span>, <span class="string">"Kivy"</span>, <span class="string">"Flutter"</span>, <span class="string">"IoT ESP32"</span>, <span class="string">"Face Recognition"</span>, <span class="string">"Firebase"</span><br>
+&nbsp;&nbsp;],<br>
+&nbsp;&nbsp;<span class="key">"bio"</span>: <span class="string">"Pengembang sistem face recognition untuk absensi & kontrol akses kampus berbasis AI dan IoT. Fokus pada implementasi teknologi nyata yang memberikan dampak."</span><br>
+}
+                </div>
+            </div>
+
+            <!-- PROJECTS -->
+            <div id="projects" class="content-section">
+<span class="comment">// Selected Projects</span><br>
+<span class="keyword">const</span> <span class="variable">projects</span> = [<br>
+
+<div class="project-grid">
+
+<div class="project-card">
+    <div class="card-inner">
+        <span class="key">id</span>: <span class="number">1</span>,<br>
+        <span class="key">name</span>: <span class="string">"Smart Campus Face Recognition"</span>,<br>
+        <span class="key">tech</span>: [<span class="string">"DeepFace"</span>, <span class="string">"Flask"</span>, <span class="string">"Flutter/Kivy"</span>],<br>
+        <span class="key">desc</span>: <span class="string">"Sistem absensi keluar masuk kampus menggunakan AI dan wajah."</span>,<br>
+        <span class="keyword">link</span>: <a href="#" class="string">"github.com/aldikurniawan-faceapp"</a>
+    </div>
+</div>
+
+<div class="project-card">
+    <div class="card-inner">
+        <span class="key">id</span>: <span class="number">2</span>,<br>
+        <span class="key">name</span>: <span class="string">"Solar Panel Tracker"</span>,<br>
+        <span class="key">tech</span>: [<span class="string">"C++"</span>, <span class="string">"ESP32"</span>],<br>
+        <span class="key">desc</span>: <span class="string">"Penggerak panel surya mengikuti matahari otomatis."</span>,<br>
+        <span class="keyword">link</span>: <a href="#" class="string">"github.com/solar-tracker"</a>
+    </div>
+</div>
+
+</div>
+];
+            </div>
+
+            <!-- CONTACT -->
+            <div id="contact" class="content-section">
+<span class="selector">.links</span> {<br>
+&nbsp;&nbsp;<span class="property">email</span>: <a href="mailto:alditampubolon054@gmail.com" class="string">"alditampubolon054@gmail.com"</a>;<br>
+&nbsp;&nbsp;<span class="property">github</span>: <a href="https://github.com/alditampubolon" class="string">"@alditampubolon"</a>;<br>
+&nbsp;&nbsp;<span class="property">linkedin</span>: <a href="#" class="string">"linkedin.com/in/aldi-kurniawan"</a>;<br>
+}
+<br><br>
+<form class="contact-form">
+<span class="comment">// Send me a message directly</span><br>
+<input type="text" placeholder="// Your Name" class="code-input">
+<input type="email" placeholder="// Your Email" class="code-input">
+<textarea placeholder="// const message = '...';" class="code-input"></textarea>
+<button class="btn-submit">submit()</button>
+</form>
+            </div>
+        </div>
+    </main>
+</div>
+
+<footer class="status-bar">
+    <div class="left">
+        <div class="item"><i class="fas fa-code-branch"></i> main*</div>
+        <div class="item"><i class="far fa-times-circle"></i> 0 errors</div>
+        <div class="item"><i class="fas fa-exclamation-triangle"></i> 0 warnings</div>
+    </div>
+    <div class="right">
+        <div class="item">Ln 14, Col 22</div>
+        <div class="item">UTF-8</div>
+        <div class="item"><i class="fas fa-bell"></i></div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
